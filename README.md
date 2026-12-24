@@ -34,16 +34,16 @@
 <!-- LETTERBOXD-WATCHED:START -->
 <table>
   <tr>
+    <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/the-conversation/"><img src="https://a.ltrbxd.com/resized/film-poster/5/1/5/2/9/51529-the-conversation-0-600-0-900-crop.jpg?v=62be27d5a2" width="150" alt="The Conversation"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/fjord-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/8/5/1/6/8/1285168-fjord-2026-0-600-0-900-crop.jpg?v=12a10d5226" width="150" alt="Fjord"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/in-the-mood-for-love/1/"><img src="https://a.ltrbxd.com/resized/sm/upload/g1/7l/2j/qk/tSRdvZY1waXrTeMqeLBmq9IRs08-0-600-0-900-crop.jpg?v=938633fc19" width="150" alt="In the Mood for Love"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/you-can-see-everything/1/"><img src="https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74" width="150" alt="You Can See Everything"/></a></td>
-    <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/heat-1995/"><img src="https://a.ltrbxd.com/resized/film-poster/5/1/9/9/4/51994-heat-0-600-0-900-crop.jpg?v=54dce97dc6" width="150" alt="Heat"/></a></td>
   </tr>
   <tr>
+    <td align="center"><b>The Conversation</b><br/>★★½</td>
     <td align="center"><b>Fjord</b><br/>★★★½</td>
     <td align="center"><b>In the Mood for Love</b><br/></td>
     <td align="center"><b>You Can See Everything</b><br/>★★★★★</td>
-    <td align="center"><b>Heat</b><br/>★★★★★</td>
   </tr>
 </table>
 <!-- LETTERBOXD-WATCHED:END -->
