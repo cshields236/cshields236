@@ -50,7 +50,7 @@
 
 # 📖 Currently Reading
 <!-- CURRENTLY-READING:START -->
-
+- [Stations](https://hardcover.app/books/stations-2026) by Louise Kennedy <br />
 <!-- CURRENTLY-READING:END -->
 
 # 📚 Last 10 Books I've Read 
