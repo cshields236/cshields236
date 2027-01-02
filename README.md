@@ -34,16 +34,16 @@
 <!-- LETTERBOXD-WATCHED:START -->
 <table>
   <tr>
+    <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/club-kid/"><img src="https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d" width="150" alt="Club Kid"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/full-metal-jacket/"><img src="https://a.ltrbxd.com/resized/sm/upload/l0/l4/6c/7v/29veIwD38rVL2qY74emXQw4y25H-0-600-0-900-crop.jpg?v=6e44829670" width="150" alt="Full Metal Jacket"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/the-holdovers/1/"><img src="https://a.ltrbxd.com/resized/film-poster/7/5/5/5/6/4/755564-the-holdovers-0-600-0-900-crop.jpg?v=99bbdd8955" width="150" alt="The Holdovers"/></a></td>
     <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/streetwise/"><img src="https://a.ltrbxd.com/resized/film-poster/2/2/9/6/8/22968-streetwise-0-600-0-900-crop.jpg?v=6a68d2fe05" width="150" alt="Streetwise"/></a></td>
-    <td align="center" width="150"><a href="https://letterboxd.com/cshields_/film/thief/"><img src="https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3" width="150" alt="Thief"/></a></td>
   </tr>
   <tr>
+    <td align="center"><b>Club Kid</b><br/>★★★★★</td>
     <td align="center"><b>Full Metal Jacket</b><br/>★★★★</td>
     <td align="center"><b>The Holdovers</b><br/>★★★★★</td>
     <td align="center"><b>Streetwise</b><br/></td>
-    <td align="center"><b>Thief</b><br/>★★★★</td>
   </tr>
 </table>
 <!-- LETTERBOXD-WATCHED:END -->
